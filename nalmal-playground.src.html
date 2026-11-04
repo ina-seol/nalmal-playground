@@ -10,7 +10,7 @@
   --lime:#A0CB75; --lime-lt:#E6F2D9; --emerald:#10B183; --emerald-lt:#D4F1E7;
   --bg:#FFFFFF; --dot:transparent; --shell:#FFFFFF; --line:#E4E5E9;
   --lcd:#F4F5F7; --lcd-ink:#1A1C21; --lcd-dot:transparent;
-  --good:#0A7F5E; --bad:#B8325C; --sky1:#BCCDEF; --sky2:#F4F6FC; --lilac:#D7CFF3; --peach:#FAD9C4; --mole:#A47148;
+  --good:#0A7F5E; --bad:#B8325C; --sky1:#BCCDEF; --sky2:#F4F6FC; --lilac:#D7CFF3; --peach:#FAD9C4; --mole:#A47148; --rose:#F6C9D6; --aqua:#C6E9EC; --sand:#EEDFBF; --slate:#D3D9E6;
   --shadow:0 1px 2px rgba(16,24,40,.06),0 6px 16px -4px rgba(16,24,40,.08); --shadow-sm:0 1px 2px rgba(16,24,40,.08);
   --drop:var(--shadow);
   --font:"Aggravo","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
@@ -58,7 +58,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;margin:0;line-height:1.15;letter-spac
 .top-actions{display:flex;gap:10px;flex-wrap:wrap}
 
 /* home: LCD */
-.lcd{position:relative;display:grid;gap:10px;padding:14px 22px 18px;margin-bottom:18px;background-color:var(--lcd);color:var(--lcd-ink);
+.lcd{position:relative;display:grid;gap:10px;padding:14px 22px 18px;margin-bottom:12px;background-color:var(--lcd);color:var(--lcd-ink);
   border:0;border-radius:20px}
 .lcd h1{font-size:clamp(26px,3.4vw,38px)}
 .lcd-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-family:var(--font-pixel);font-size:17px}
@@ -69,8 +69,8 @@ h1,h2,h3{font-weight:700;text-wrap:balance;margin:0;line-height:1.15;letter-spac
 .lcd-top{display:flex;gap:10px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .lcd-head{display:flex;align-items:baseline;gap:6px 18px;flex-wrap:wrap;min-width:0}
 .unit-all{display:flex;gap:8px;flex-wrap:wrap}
-.units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 8px}
-.unit{display:flex;align-items:center;gap:6px;min-height:40px;padding:3px 10px;text-align:left;font-weight:500;font-size:15px;line-height:1.2;
+.units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 8px}
+.unit{display:flex;align-items:center;gap:6px;min-height:36px;padding:3px 10px;text-align:left;font-weight:500;font-size:15px;line-height:1.2;
   color:var(--ink);background:var(--shell);border:1px solid var(--line);border-radius:999px;transition:transform .1s,background-color .12s}
 .unit:hover{transform:translateY(-2px)}
 .unit:active{transform:scale(.97);box-shadow:var(--shadow-sm)}
@@ -107,29 +107,28 @@ h1,h2,h3{font-weight:700;text-wrap:balance;margin:0;line-height:1.15;letter-spac
 .notice b{font-weight:700}
 
 /* cartridges */
-.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media (max-width:1100px){.games{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px}
 /* 가로형 카드: 그림은 왼쪽, 이름·설명·별은 오른쪽. 놀이 12개가 크롬북 한 화면에 들어오도록 */
-.cart{--c:var(--melon);position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);align-items:stretch;gap:12px;padding:8px;text-align:left;
+.cart{--c:var(--melon);position:relative;display:grid;grid-template-columns:70px minmax(0,1fr);align-items:stretch;gap:10px;padding:6px;text-align:left;
   background:var(--shell);border:1px solid var(--line);border-radius:var(--r-panel);box-shadow:var(--shadow-sm);
   transition:transform .16s cubic-bezier(.2,.9,.3,1.3),box-shadow .16s}
 .cart:hover:not(:disabled){transform:translateY(-2px);box-shadow:var(--shadow)}
 .cart:active:not(:disabled){transform:scale(.97);box-shadow:var(--shadow-sm)}
 .cart:disabled{filter:grayscale(.7);opacity:.75}
-.cart .ill{position:relative;min-height:74px;display:grid;place-items:center;background:var(--c);border-radius:12px}
+.cart .ill{position:relative;min-height:60px;display:grid;place-items:center;background:var(--c);border-radius:12px}
 /* 단축키는 그림 왼쪽 위, 별은 그림 아래에 얹어 카드 높이를 줄입니다 */
 .cart .ill .kbd{position:absolute;top:4px;left:4px;min-width:22px;height:20px;font-size:12px}
 .cart .ill .stars{position:absolute;bottom:3px;left:50%;translate:-50% 0;gap:0;padding:1px 3px;background:var(--shell);border-radius:999px}
 .cart .ill .stars .ico{width:14px;height:14px}
-.cart .ill svg{width:74px;height:auto;max-width:100%}
+.cart .ill svg{width:62px;height:auto;max-width:100%}
 .ill .f{fill:var(--shell);stroke:var(--royal-dk);stroke-width:2.6}
 .ill .h{fill:var(--canary-lt);stroke:var(--royal-dk);stroke-width:2.6}
 .ill .s{fill:none;stroke:var(--royal-dk);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .ill .w{fill:none;stroke:var(--shell);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .ill text{font-family:var(--font);font-weight:700;font-size:14px;fill:var(--royal-dk)}
 .label{display:grid;align-content:center;gap:3px;padding:2px 2px 2px 0;min-width:0}
-.label h2{font-size:19px}
-.label p{margin:0;font-weight:300;font-size:14px;line-height:1.35;color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.label h2{font-size:17px}
+.label p{margin:0;font-weight:300;font-size:13px;line-height:1.3;color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .label p.need{color:var(--bad);font-weight:500}
 .stars{display:inline-flex;gap:2px;align-items:center}
 .stars .ico{width:18px;height:18px;fill:var(--line);stroke:none}
@@ -420,6 +419,88 @@ span.so-empty{border-color:var(--line)}
 .ml-hole .k{position:absolute;top:4px;left:6px;z-index:3;font-family:var(--font-pixel);font-size:12px;background:var(--shell);border:1px solid var(--line);border-radius:6px;padding:0 5px;line-height:16px}
 .ml-wrap .gain{top:-8px;left:50%;right:auto;translate:-50% 0;white-space:nowrap;z-index:4}
 
+/* spelling tetris: big letters, the word's meaning and blanks on the side */
+.tt-tile.ch b{font-size:clamp(18px,3vw,30px)}
+.tt-target b.mean{justify-self:start;font-size:clamp(20px,2.4vw,28px);line-height:1.25;background:var(--melon-lt);border-radius:10px;padding:2px 10px}
+.tt-slots{display:flex;gap:4px;flex-wrap:wrap}
+.tt-slots span{display:grid;place-items:center;width:24px;height:30px;border-bottom:3px solid var(--line);font-weight:700;font-size:20px}
+.tt-nexts{display:flex;gap:6px}
+.tt-nexts span{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--shell);font-weight:700;font-size:22px}
+.tt-nexts span:first-child{outline:3px solid var(--melon);outline-offset:-1px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* crossword: grid on the left, clue lists on the right */
+.cw{display:flex;gap:20px;justify-content:center;align-items:flex-start}
+.cw-left{display:grid;gap:8px;justify-items:center;min-width:0}
+.cw-bar{margin:0;min-height:32px;text-align:center;font-size:18px}
+.cw-bar b{font-family:var(--font-pixel);font-weight:400;background:var(--rose);border-radius:8px;padding:0 8px;margin-right:4px}
+.cw-bar small,.cw-clue small{color:var(--ink-soft);font-size:13px}
+.cw-grid{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));grid-auto-rows:var(--cell);gap:2px}
+.cw-cell{position:relative;width:var(--cell);height:var(--cell);padding:0;border:1.5px solid var(--ink);border-radius:5px;background:var(--shell);color:var(--ink);font-weight:700;font-size:calc(var(--cell) * .56);line-height:1}
+.cw-cell .n{position:absolute;top:1px;left:2px;font-size:calc(var(--cell) * .26);font-weight:500;color:var(--ink-soft);line-height:1}
+.cw-cell.word{background:var(--canary-lt)}
+.cw-cell.sel{background:var(--canary)}
+.cw-cell.ok{background:var(--emerald-lt);color:var(--good)}
+.cw-cell.ok.sel{background:var(--canary)}
+.cw-cell.bad{background:var(--melon-lt);color:var(--bad)}
+.cw-cell.rev{color:var(--royal)}
+.cw-clues{width:330px;display:grid;gap:8px;align-content:start;max-height:calc(100dvh - 262px);overflow:auto;padding:12px;background:var(--shell);border:1px solid var(--line);border-radius:var(--r-panel)}
+.cw-clues h3{font-size:16px;margin-top:4px}
+.cw-tools{display:flex;gap:8px;flex-wrap:wrap}
+.cw-clues ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.cw-clue{width:100%;display:flex;gap:8px;align-items:baseline;text-align:left;border:0;background:none;padding:6px 8px;border-radius:8px;font-size:15px;line-height:1.3;color:var(--ink)}
+.cw-clue b{font-family:var(--font-pixel);font-weight:400;min-width:1.4em}
+.cw-clue.cur{background:var(--canary-lt)}
+.cw-clue.done{color:var(--ink-soft)}
+.cw-clue.done>span{text-decoration:line-through}
+.cw-clue i{font-style:normal;font-weight:700;color:var(--good);display:inline-block;text-decoration:none}
+.cw .ld-keys{width:100%}
+@media (hover:hover) and (pointer:fine){.cw .ld-keys{display:none}}
+@media (max-width:900px){.cw{flex-direction:column;align-items:center}.cw-clues{width:100%;max-height:none}}
+
+/* word search: letter grid with coloured bands over the words found */
+.ws{display:flex;gap:20px;justify-content:center;align-items:flex-start}
+.ws-board{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--cell));grid-auto-rows:var(--cell);padding:8px;background:var(--shell);border:1px solid var(--line);border-radius:var(--r-panel);box-shadow:var(--shadow);touch-action:none;user-select:none;-webkit-user-select:none}
+.ws-cell{position:relative;z-index:1;width:var(--cell);height:var(--cell);padding:0;border:0;border-radius:50%;background:none;color:var(--ink);font-weight:700;font-size:calc(var(--cell) * .55);line-height:1}
+.ws-cell.anchor{background:var(--canary)}
+.ws-cell.hint{animation:pulse .7s 3}
+.ws-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ws-lines line{stroke-linecap:round;opacity:.5}
+.ws-side{width:290px}
+/* narrow screens: the meanings sit above the board as small chips so both show without scrolling far */
+@media (max-width:900px){.ws{flex-direction:column;align-items:center;gap:10px}.ws-side{order:-1;width:100%;padding:8px 10px;gap:6px}.ws-side h3{display:none}.ws-side ol{display:flex;flex-wrap:wrap;gap:4px}.ws-side .cw-clue{width:auto;padding:3px 8px;font-size:14px;background:var(--lcd)}.ws-side .tools{margin-top:0!important;justify-content:flex-start}}
+
+/* letter join (2048 style) */
+.jn{display:grid;gap:12px;justify-items:center;max-width:700px;margin:0 auto}
+.jn-mean{font-weight:700;font-size:clamp(24px,4vw,34px);background:var(--sand);border:1px solid var(--line);border-radius:var(--r-ctl);padding:0 16px;box-shadow:var(--shadow-sm)}
+.jn-board{position:relative;width:min(100%,420px,calc(100dvh - 350px));aspect-ratio:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:8px;padding:10px;background:#D9DBE1;border-radius:var(--r-panel);touch-action:none}
+.jn-board .gain{top:40%;left:50%;right:auto;translate:-50% 0;white-space:nowrap;z-index:2}
+.jn-cell{border-radius:10px;background:var(--lcd)}
+.jn-tile{display:grid;place-items:center;min-width:0;overflow:hidden;padding:4px;border:1px solid var(--line);border-radius:10px;background:var(--shell);box-shadow:var(--shadow-sm)}
+.jn-tile b{font-weight:700;font-size:clamp(16px,4vw,32px);line-height:1;white-space:nowrap}
+.jn-tile.n2{background:var(--lime-lt)} .jn-tile.n3{background:var(--canary-lt)} .jn-tile.n4{background:var(--lilac)} .jn-tile.n5{background:var(--peach)} .jn-tile.n6{background:var(--sky1)}
+.jn-tile.pop{animation:bump .25s}
+.jn-pad .btn{min-height:52px}
+
+/* dictation */
+.dc{position:relative;max-width:640px;min-height:300px;margin:0 auto;display:grid;gap:14px;justify-items:center;align-content:start;text-align:center}
+.dc-start{position:static;min-height:280px}
+.dc-count{margin:0;font-family:var(--font-pixel);color:var(--ink-soft)}
+.dc-ear{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.dc-play{min-height:60px;font-size:21px;padding:8px 26px}
+.dc-mean{margin:0;font-weight:700;font-size:24px;background:var(--slate);border-radius:var(--r-ctl);padding:2px 16px}
+.dc-form{display:flex;gap:10px;width:100%}
+.dc-form .btn{flex:none}
+input.tx.dc-in{flex:1;min-width:0;font-size:30px;font-weight:700;text-align:center;letter-spacing:.06em}
+.dc-res{min-height:96px;display:grid;gap:4px;align-content:start}
+.dc-res p{margin:0;font-size:18px}
+.dc-res .right{color:var(--good);font-weight:700}
+.dc-res .right .ico{vertical-align:-4px;margin-right:4px}
+.dc-res .diff{font-size:28px;font-weight:700;letter-spacing:.08em}
+.dc-res .diff .x{color:var(--bad);text-decoration:underline wavy}
+.dc-res .diff .miss{color:var(--ink-soft);opacity:.5}
+.dc-next{color:var(--ink-soft);font-size:15px !important}
+
 /* teacher */
 .teach{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
 .panel{background:var(--shell);border:1px solid var(--line);border-radius:var(--r-panel);box-shadow:var(--shadow-sm);padding:18px;display:grid;gap:12px;min-width:0}
@@ -460,7 +541,7 @@ label.btn{cursor:pointer}
 .modal p{margin:0;color:var(--ink-soft);font-weight:300}
 .modal .stars .ico{width:52px;height:52px}
 .modal .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--royal-dk);color:var(--shell);
+.toast{pointer-events:none;position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--royal-dk);color:var(--shell);
   padding:12px 18px;border-radius:var(--r-ctl);z-index:30;max-width:calc(100% - 32px);text-align:center;box-shadow:var(--drop)}
 
 @keyframes bump{0%{transform:scale(.88)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
@@ -692,10 +773,14 @@ var ILL={
  balloon:'<svg viewBox="0 0 130 90"><ellipse class="f" cx="45" cy="32" rx="21" ry="25"/><path class="w" d="M45 57q-4 12 2 26"/><ellipse class="h" cx="88" cy="26" rx="18" ry="22"/><path class="w" d="M88 48q6 11-1 24"/></svg>',
  solitaire:'<svg viewBox="0 0 130 90"><rect class="f" x="12" y="6" width="34" height="46" rx="6"/><rect class="f" x="12" y="18" width="34" height="46" rx="6"/><rect class="f" x="12" y="30" width="34" height="46" rx="6"/><text x="16" y="58">dog</text><path class="s" d="M54 54h20m-6-6l6 6-6 6"/><rect class="h" x="84" y="20" width="34" height="46" rx="6" transform="rotate(6 101 43)"/><text x="94" y="49" transform="rotate(6 101 43)">개</text></svg>',
  snake:'<svg viewBox="0 0 130 90"><path class="s" d="M14 64h30v-26h30v26h18" style="stroke-width:12;stroke:var(--emerald)"/><path class="s" d="M14 64h30v-26h30v26h18"/><circle class="h" cx="96" cy="64" r="8"/><rect class="f" x="104" y="20" width="20" height="22" rx="5"/><text x="109" y="36">p</text><rect class="f" x="6" y="16" width="20" height="22" rx="5"/><text x="11" y="32">a</text></svg>',
- tetris:'<svg viewBox="0 0 130 90"><rect class="f" x="44" y="6" width="42" height="20" rx="5"/><path class="s" d="M65 30v8m-4-4l4 4 4-4"/><rect class="f" x="16" y="64" width="32" height="20" rx="5"/><rect class="h" x="50" y="64" width="32" height="20" rx="5"/><rect class="f" x="84" y="64" width="32" height="20" rx="5"/><rect class="h" x="84" y="42" width="32" height="20" rx="5"/></svg>',
+ tetris:'<svg viewBox="0 0 130 90"><rect class="f" x="54" y="4" width="22" height="22" rx="4"/><text x="60" y="20">a</text><path class="s" d="M65 31v9m-4-4l4 4 4-4"/><rect class="h" x="31" y="62" width="22" height="22" rx="4"/><text x="37" y="78">c</text><rect class="f" x="54" y="62" width="22" height="22" rx="4" stroke-dasharray="4 3"/><rect class="h" x="77" y="62" width="22" height="22" rx="4"/><text x="84" y="78">t</text></svg>',
  match:'<svg viewBox="0 0 130 90"><rect class="f" x="10" y="12" width="32" height="30" rx="6"/><rect class="h" x="49" y="12" width="32" height="30" rx="6"/><rect class="f" x="88" y="12" width="32" height="30" rx="6"/><path class="s" d="M14 27h102"/><rect class="h" x="10" y="50" width="32" height="30" rx="6"/><rect class="f" x="49" y="50" width="32" height="30" rx="6"/><rect class="h" x="88" y="50" width="32" height="30" rx="6"/></svg>',
  fishing:'<svg viewBox="0 0 130 90"><path class="s" d="M104 2v42"/><path class="s" d="M104 44a6 6 0 1 1-6 6"/><path class="h" d="M30 62c10-14 40-14 52 0-12 14-42 14-52 0z"/><path class="h" d="M30 62l-12-9v18z"/><circle cx="72" cy="59" r="2.5" fill="var(--royal-dk)"/><rect class="f" x="6" y="8" width="84" height="26" rx="6"/><text x="14" y="26">I ___ it.</text></svg>',
  ladder:'<svg viewBox="0 0 130 90"><g stroke="var(--royal-dk)" stroke-width="2.4"><rect x="26" y="12" width="24" height="26" rx="4" fill="var(--canary)"/><rect x="53" y="12" width="24" height="26" rx="4" fill="var(--emerald)"/><rect x="80" y="12" width="24" height="26" rx="4" fill="var(--shell)"/><rect x="26" y="48" width="24" height="26" rx="4" fill="var(--emerald)"/><rect x="53" y="48" width="24" height="26" rx="4" fill="var(--emerald)"/><rect x="80" y="48" width="24" height="26" rx="4" fill="var(--emerald)"/></g><text x="33" y="30">t</text><text x="59" y="30">a</text><text x="87" y="30">p</text><text x="33" y="66" style="fill:#fff">c</text><text x="59" y="66" style="fill:#fff">a</text><text x="88" y="66" style="fill:#fff">t</text></svg>',
+ cross:'<svg viewBox="0 0 130 90"><g class="f"><rect x="20" y="32" width="20" height="20" rx="3"/><rect x="42" y="32" width="20" height="20" rx="3"/><rect x="64" y="32" width="20" height="20" rx="3"/><rect x="86" y="32" width="20" height="20" rx="3"/><rect x="64" y="10" width="20" height="20" rx="3"/><rect x="64" y="54" width="20" height="20" rx="3"/></g><text x="26" y="47">c</text><text x="48" y="47">a</text><text x="70" y="47">k</text><text x="92" y="47">e</text><text x="70" y="25">s</text><text x="72" y="69">i</text></svg>',
+ search:'<svg viewBox="0 0 130 90"><rect class="f" x="14" y="6" width="102" height="78" rx="10"/><line x1="30" y1="29" x2="74" y2="29" stroke="var(--melon)" stroke-width="16" stroke-linecap="round" opacity=".6"/><line x1="30" y1="67" x2="96" y2="29" stroke="var(--emerald)" stroke-width="16" stroke-linecap="round" opacity=".5"/><text x="25" y="34" style="letter-spacing:9px">dogx</text><text x="25" y="53" style="letter-spacing:9px">penk</text><text x="25" y="72" style="letter-spacing:9px">catb</text></svg>',
+ join:'<svg viewBox="0 0 130 90"><rect class="f" x="8" y="30" width="28" height="30" rx="6"/><text x="17" y="50">c</text><rect class="f" x="40" y="30" width="32" height="30" rx="6"/><text x="47" y="50">at</text><path class="s" d="M78 45h10m-5-5l5 5-5 5"/><rect class="h" x="94" y="26" width="32" height="38" rx="6"/><text x="98" y="50">cat</text></svg>',
+ dictation:'<svg viewBox="0 0 130 90"><path class="f" d="M14 34h12l14-12v46L26 56H14z"/><path class="s" d="M48 34a14 14 0 0 1 0 22M57 26a26 26 0 0 1 0 38"/><rect class="f" x="70" y="52" width="54" height="24" rx="6"/><text x="77" y="69">ap_le</text></svg>',
  mole:'<svg viewBox="0 0 130 90"><ellipse cx="65" cy="78" rx="46" ry="10" fill="var(--royal-dk)"/><path d="M38 78V46a27 27 0 0 1 54 0v32z" fill="var(--mole)" stroke="var(--royal-dk)" stroke-width="2.6"/><circle cx="56" cy="40" r="3" fill="var(--royal-dk)"/><circle cx="74" cy="40" r="3" fill="var(--royal-dk)"/><ellipse cx="65" cy="49" rx="6" ry="4" fill="var(--melon)"/><rect class="f" x="40" y="58" width="50" height="17" rx="4"/><text x="53" y="71">cat</text></svg>'
 };
 var GAMES={
@@ -706,11 +791,15 @@ var GAMES={
  balloon:{name:'풍선 팡팡',color:'--royal',desc:'빠르게 떠오르는 풍선 중 뜻에 맞는 낱말을 터뜨려요.',how:'위에 나온 뜻에 맞는 낱말 풍선을 누르세요. 틀리거나 놓치면 하트가 하나 줄어요.',need:function(){return deck.words.length>=4},needMsg:'낱말이 4개 이상 필요해요'},
  solitaire:{name:'낱말 솔리테어',color:'--sky1',desc:'뒤집힌 카드 속에서 낱말과 뜻의 짝을 찾아 판을 비워요.',how:'열 맨 위 카드를 고르고 그 짝을 고르면 둘 다 사라져요. 짝이 안 보이면 카드를 위쪽 짝 칸이나 빈 열로 옮겨 아래 카드를 뒤집으세요. 덱을 누르면 카드가 한 장씩 나와요.',need:function(){return deck.words.length>=6},needMsg:'낱말이 6개 이상 필요해요'},
  snake:{name:'철자 뱀',color:'--emerald-lt',desc:'뜻을 보고 영어 철자를 순서대로 먹어 낱말을 완성해요.',how:'위에 나온 뜻의 영어 낱말을 생각하고, 뱀을 움직여 알파벳을 철자 순서대로 먹으세요. 다른 글자를 먹거나 몸에 부딪히면 하트가 줄어요. 벽은 반대편으로 이어져요.',need:function(){return snakeWords().length>=4},needMsg:'영어 낱말이 4개 이상 필요해요'},
- tetris:{name:'낱말 테트리스',color:'--melon-lt',desc:'떨어지는 블록을 짝 옆에 놓아 없애요.',how:'떨어지는 블록을 짝(낱말과 뜻) 위나 옆에 닿게 놓으면 둘 다 사라져요. 가로 한 줄을 다 채워도 줄이 지워져요. 블록이 맨 위까지 쌓이면 끝나요. 줄을 누르면 그 줄로 바로 떨어져요.',need:function(){return deck.words.length>=4},needMsg:'낱말이 4개 이상 필요해요'},
+ tetris:{name:'철자 테트리스',color:'--melon-lt',desc:'섞여서 떨어지는 글자를 한 줄에 철자 순서대로 놓아요.',how:'뜻을 보고, 섞여서 떨어지는 글자를 가로 한 줄에 왼쪽부터 철자 순서대로 이어 놓으면 그 줄의 낱말이 지워져요. 가로 한 줄이 꽉 차도 지워져요. 글자가 맨 위까지 쌓이면 끝나요. 줄을 누르면 그 줄로 바로 떨어져요.',need:function(){return snakeWords().filter(function(w){return w.w.length>=3&&w.w.length<=6}).length>=4},needMsg:'영어 낱말이 4개 이상 필요해요'},
  match:{name:'낱말 매치',color:'--canary-lt',desc:'같은 낱말 세 개를 한 줄로 이어 터뜨려요.',how:'이웃한 두 칸을 차례로 고르거나 밀어서 바꾸세요. 같은 낱말이 세 개 이상 한 줄로 이어지면 터져요. 낱말과 뜻은 섞여 있어도 돼요(apple·사과·apple). 20번 움직이는 동안 점수를 모아요.',need:function(){return uniqueWords(deck.words).length>=5},needMsg:'낱말이 5개 이상 필요해요'},
  fishing:{name:'빈칸 문장 낚시',color:'--lime-lt',desc:'문장의 빈칸에 들어갈 낱말 물고기를 낚아요.',how:'위 문장의 빈칸에 들어갈 낱말이 적힌 물고기를 누르세요. 맞히면 문장을 읽어 줘요. 틀린 물고기는 잠깐 도망가요.',need:function(){return blankList().length>=2},needMsg:'문장이 2개 이상 필요해요'},
  ladder:{name:'글자 사다리',color:'--lilac',desc:'뜻을 보고 영어 철자를 여섯 번 안에 맞혀요.',how:'뜻에 맞는 영어 낱말을 칸 수만큼 쓰고 확인을 누르세요. 초록은 자리까지 맞은 글자, 노랑은 낱말에 있지만 자리가 다른 글자, 회색은 없는 글자예요. 세 번 틀리면 첫 글자를 알려 줘요.',need:function(){return ladderWords().length>=3},needMsg:'영어 낱말이 3개 이상 필요해요',typing:true},
- mole:{name:'두더지 잡기',color:'--peach',desc:'뜻에 맞는 낱말을 든 두더지만 재빨리 잡아요.',how:'위에 나온 뜻에 맞는 낱말 팻말을 든 두더지를 누르세요. 60초 안에 15마리를 잡아 보세요. 다른 두더지를 잡으면 실수로 세요.',need:function(){return uniqueWords(deck.words).length>=4},needMsg:'낱말이 4개 이상 필요해요'}
+ mole:{name:'두더지 잡기',color:'--peach',desc:'뜻에 맞는 낱말을 든 두더지만 재빨리 잡아요.',how:'위에 나온 뜻에 맞는 낱말 팻말을 든 두더지를 누르세요. 60초 안에 15마리를 잡아 보세요. 다른 두더지를 잡으면 실수로 세요.',need:function(){return uniqueWords(deck.words).length>=4},needMsg:'낱말이 4개 이상 필요해요'},
+ cross:{name:'십자말풀이',color:'--rose',desc:'뜻만 보고 가로세로 낱말 칸을 채워요.',how:'칸을 누르고 영어 글자를 쳐서 가로·세로 낱말을 채우세요. 열쇠는 한국어 뜻뿐이에요. 같은 칸을 다시 누르면 가로와 세로가 바뀌어요. 확인을 누르면 틀린 글자가 빨갛게 보여요.',need:function(){return crossWords().length>=5},needMsg:'영어 낱말이 5개 이상 필요해요',typing:true},
+ search:{name:'낱말 찾기',color:'--aqua',desc:'글자판에 숨은 낱말을 뜻만 보고 찾아요.',how:'뜻에 맞는 영어 낱말을 글자판에서 찾아 첫 글자부터 끝 글자까지 끌어서 이으세요. 첫 글자와 끝 글자를 차례로 눌러도 돼요. 가로·세로·대각선으로, 거꾸로 숨은 낱말도 있어요.',need:function(){return crossWords().length>=5},needMsg:'영어 낱말이 5개 이상 필요해요'},
+ join:{name:'철자 합치기',color:'--sand',desc:'판을 밀어 글자 조각을 이어 낱말을 완성해요.',how:'방향키나 손가락으로 판 전체를 밀어요. 부딪힌 두 조각이 이어서 낱말의 한 부분이 되면 합쳐지고, 같은 조각끼리 쓸모없으면 사라져요. 뜻에 맞는 낱말을 완성하면 다음 낱말로 넘어가요.',need:function(){return snakeWords().filter(function(w){return w.w.length>=3&&w.w.length<=6}).length>=3},needMsg:'영어 낱말이 3개 이상 필요해요'},
+ dictation:{name:'받아쓰기',color:'--slate',desc:'영어 발음만 듣고 철자를 써요.',how:'듣기를 누르면 영어 낱말을 읽어 줘요. 듣고 철자를 써서 확인하세요. 뜻 보기를 누르면 뜻이 나와요. 틀린 낱말은 마지막에 한 번 더 나와요. 소리를 켜 주세요.',need:function(){return snakeWords().length>=5},needMsg:'영어 낱말이 5개 이상 필요해요'}
 };
 var KEYHOW={
  memory:' 키보드: <span class="kbd">←↑↓→</span> 이동, <span class="kbd">Enter</span> 뒤집기.',
@@ -724,9 +813,13 @@ var KEYHOW={
  match:' 키보드: <span class="kbd">←↑↓→</span> 이동, <span class="kbd">Enter</span> 고르기, 옆 칸에서 <span class="kbd">Enter</span> 바꾸기.',
  fishing:' 키보드: 물고기에 적힌 숫자 <span class="kbd">1</span>~<span class="kbd">4</span>를 누르세요.',
  ladder:' 키보드: 글자를 치고 <span class="kbd">Enter</span>로 확인, <span class="kbd">Backspace</span>로 지우기.',
- mole:' 키보드: 구멍 숫자 <span class="kbd">1</span>~<span class="kbd">9</span>를 누르세요.'
+ mole:' 키보드: 구멍 숫자 <span class="kbd">1</span>~<span class="kbd">9</span>를 누르세요.',
+ cross:' 키보드: 글자 치기, <span class="kbd">←↑↓→</span> 칸 옮기기, <span class="kbd">Space</span> 가로/세로 바꾸기, <span class="kbd">Backspace</span> 지우기.',
+ search:' 키보드: <span class="kbd">←↑↓→</span> 이동, <span class="kbd">Enter</span>로 첫 글자와 끝 글자 고르기.',
+ join:' 키보드: <span class="kbd">←↑↓→</span> 또는 <span class="kbd">WASD</span>로 밀기.',
+ dictation:' 키보드: 쓰고 <span class="kbd">Enter</span>로 확인.'
 };
-var ORDER=['memory','shisen','merge','sentence','balloon','solitaire','snake','tetris','match','fishing','ladder','mole'];
+var ORDER=['memory','shisen','merge','sentence','balloon','solitaire','snake','tetris','match','fishing','ladder','mole','cross','search','join','dictation'];
 /* home shortcuts: the first ten games get a number key, 0 standing for the tenth */
 var GAME_KEYS='1234567890';
 
@@ -794,7 +887,7 @@ function go(screen){
 /* first screen: pick a textbook. Grades not filled in yet stay closed for students; the teacher can open them to add words */
 var GRADE_COLOR={g3:'--melon',g4:'--emerald',g5:'--canary',g6:'--sky1'};
 function renderStart(prev){
-  view.innerHTML='<section class="lcd pick-lcd"><h1>어느 교과서로 복습할까요?</h1><p class="pick-hint">학년을 고르면 단원과 놀이 열두 가지가 나와요. 키보드 숫자 <span class="kbd">3</span>~<span class="kbd">6</span>으로도 고를 수 있어요.</p></section>'+
+  view.innerHTML='<section class="lcd pick-lcd"><h1>어느 교과서로 복습할까요?</h1><p class="pick-hint">학년을 고르면 단원과 놀이 열여섯 가지가 나와요. 키보드 숫자 <span class="kbd">3</span>~<span class="kbd">6</span>으로도 고를 수 있어요.</p></section>'+
     '<div class="sets">'+lib.sets.map(function(s){
       var g=(/(\d)학년/.exec(s.name)||[])[1]||'',n=setWords(s),ready=setReady(s),open=ready||canTeach;
       var units=s.units.filter(function(u){return u.words.length}).length;
@@ -837,7 +930,7 @@ function renderGame(key){
     '<p class="howto">'+g.how+'<span class="hide-sm">'+KEYHOW[key]+'</span></p><div id="stage"></div>';
   var stage=document.getElementById('stage'),stats=document.getElementById('stats');
   var setStats=function(h){stats.innerHTML=h};
-  ({memory:gMemory,shisen:gShisen,merge:gMerge,sentence:gSentence,balloon:gBalloon,solitaire:gSolitaire,snake:gSnake,tetris:gTetris,match:gMatch,fishing:gFishing,ladder:gLadder,mole:gMole})[key](stage,setStats);
+  ({memory:gMemory,shisen:gShisen,merge:gMerge,sentence:gSentence,balloon:gBalloon,solitaire:gSolitaire,snake:gSnake,tetris:gTetris,match:gMatch,fishing:gFishing,ladder:gLadder,mole:gMole,cross:gCross,search:gSearch,join:gJoin,dictation:gDictation})[key](stage,setStats);
 }
 
 /* phones: a timed game needs the whole board on screen, so fold the instructions and scroll the game header to the top */
@@ -869,7 +962,7 @@ function fit(el,box,widthOnly){
 function fitAll(root,sel,boxSel){[].forEach.call(root.querySelectorAll(sel),function(el){fit(el,boxSel?el.closest(boxSel):el)})}
 /* merge tiles: when even the smallest text still overflows, drop the small 낱말/뜻 label to make room */
 function fitMerge(root){fitAll(root,'.mg-word b','.mg-cell');[].forEach.call(root.querySelectorAll('.mg-cell'),function(c){c.classList.remove('tight');if(c.scrollHeight>c.clientHeight+.5){c.classList.add('tight');var b=c.querySelector('.mg-word b');if(b)fit(b,c)}})}
-function fitStage(){var s=document.getElementById('stage');if(!s)return;fitMerge(s);fitAll(s,'.ss-tile');fitAll(s,'.mface.front b','.mface');fitAll(s,'.so-card b','.so-card');fitAll(s,'.tt-tile b');fitAll(s,'.m3-cell b','.m3-cell');fitAll(s,'.ml-sign');[].forEach.call(s.querySelectorAll('.balloon'),function(b){fit(b,b,true)})}
+function fitStage(){var s=document.getElementById('stage');if(!s)return;fitMerge(s);fitAll(s,'.ss-tile');fitAll(s,'.mface.front b','.mface');fitAll(s,'.so-card b','.so-card');fitAll(s,'.tt-tile b');fitAll(s,'.m3-cell b','.m3-cell');fitAll(s,'.ml-sign');fitAll(s,'.jn-tile b','.jn-tile');[].forEach.call(s.querySelectorAll('.balloon'),function(b){fit(b,b,true)})}
 if(LOCAL)window.__nmFit=fit;
 var fitTimer;window.addEventListener('resize',function(){clearTimeout(fitTimer);fitTimer=setTimeout(fitStage,120)});
 /* Hangul glyphs are wider than Latin ones, so weigh them more when picking a starting size */
@@ -879,6 +972,17 @@ function uniqueWords(list){var sw={},sm={};return shuffle(list.slice()).filter(f
 /* snake spells plain words only: no spaces, apostrophes or hyphens */
 function snakeWords(){var seen={};return deck.words.filter(function(w){var k=w.w.toLowerCase();if(!/^[a-z]{2,8}$/.test(k)||seen[k])return false;seen[k]=1;return true})}
 /* ladder spells words of 3 to 7 plain letters */
+/* crossword and word search hide words of three or more plain letters */
+function crossWords(){return snakeWords().filter(function(w){return w.w.length>=3})}
+/* on-screen QWERTY for the spelling games; a key can carry a colour state (g / y / x) */
+function keyboardHTML(states,enterLabel){
+  states=states||{};
+  return'<div class="ld-keys">'+['qwertyuiop','asdfghjkl','zxcvbnm'].map(function(row,ri){
+    var h=row.split('').map(function(k){var st=states[k]||'';return'<button class="ld-key '+st+'" data-k="'+k+'" data-key="k'+k+'" aria-label="'+k+(st==='g'?', 맞은 자리':st==='y'?', 다른 자리':st==='x'?', 없는 글자':'')+'">'+k+'</button>'}).join('');
+    if(ri===2)h='<button class="ld-key wide" data-k="enter" data-key="kenter">'+enterLabel+'</button>'+h+'<button class="ld-key wide" data-k="back" data-key="kback" aria-label="한 글자 지우기">⌫</button>';
+    return'<div class="ld-krow">'+h+'</div>';
+  }).join('')+'</div>';
+}
 function ladderWords(){return snakeWords().filter(function(w){return w.w.length>=3&&w.w.length<=7})}
 /* sentences with a word that can be blanked out: a whole token of two or more letters, punctuation kept outside the blank */
 function blankList(){
@@ -1545,52 +1649,51 @@ function gSnake(stage,setStats){
   cleanup=function(){alive=false;cancelAnimationFrame(raf);timers.forEach(clearTimeout);window.removeEventListener('resize',size)};
 }
 
-/* 8. word tetris: a falling word or meaning; land it on or beside its partner and both clear. a full row clears too */
+/* 8. spelling tetris: the letters of the word fall one at a time, in mixed order.
+   line them up left to right in one row to spell the word and that run clears. a full row clears too */
 function gTetris(stage,setStats){
-  var narrow=innerWidth<600,C=narrow?4:5,R=narrow?9:8,ASP=narrow?1.5:1.8,GOAL=narrow?10:12;
-  var ws=uniqueWords(deck.words).slice(0,10),uid=0;
-  function tile(id,k){return{id:id,k:k,t:k==='w'?ws[id].w:ws[id].m,u:++uid}}
-  function randTile(){return tile(Math.floor(Math.random()*ws.length),Math.random()<.5?'w':'m')}
-  function partner(t){return tile(t.id,t.k==='w'?'m':'w')}
-  function isPair(a,b){return a&&b&&a.id===b.id&&a.k!==b.k}
-  var grid=[],r,c;for(r=0;r<R;r++){grid.push(new Array(C).fill(null))}
-  /* two starting rows with no pair already touching */
-  for(r=R-2;r<R;r++)for(c=0;c<C;c++){
-    if(r===R-2&&Math.random()<.5)continue;
-    for(var g=0;g<30;g++){var t=randTile();if(!isPair(t,grid[r][c-1])&&!(r+1<R&&isPair(t,grid[r+1][c])))break}
-    grid[r][c]=t;
+  var narrow=innerWidth<600,C=narrow?7:8,R=narrow?10:9;
+  var list=pick(snakeWords().filter(function(w){return w.w.length>=3&&w.w.length<=C-1}),8),N=list.length;
+  var grid=[],r;for(r=0;r<R;r++)grid.push(new Array(C).fill(null));
+  var ri=0,word='',L=0,queue=[],fall=null,done=0,drops=0,wordDrops=0,need=0,alive=true,started=false,busy=false,acc=0,timers=[];
+  var ABC='abcdefghijklmnopqrstuvwxyz'.split('');
+  /* one shuffled set of the word's letters; from the third word on, one stray letter is mixed in */
+  function refill(){
+    var q=shuffle(word.split(''));
+    if(ri>=2){var other=ABC.filter(function(ch){return word.indexOf(ch)<0});q.splice(1+Math.floor(Math.random()*q.length),0,rnd(other))}
+    queue=queue.concat(q);
   }
-  /* settle the top row so nothing floats */
-  for(c=0;c<C;c++)if(!grid[R-1][c]&&grid[R-2][c]){grid[R-1][c]=grid[R-2][c];grid[R-2][c]=null}
-  function exposed(){var a=[];for(var c=0;c<C;c++)for(var r=0;r<R;r++)if(grid[r][c]){a.push(grid[r][c]);break}return a}
-  /* most blocks are the partner of a block you can reach, so every drop can be useful */
-  function makeNext(){var ex=exposed();return ex.length&&Math.random()<.72?partner(rnd(ex)):randTile()}
-  var fall=null,next=makeNext(),cleared=0,misses=0,alive=true,started=false,busy=false,acc=0,timers=[];
-  var stepMs=function(){return Math.max(360,880-cleared*40)*(reduceMotion?1.3:1)};
-  var boardStyle='aspect-ratio:'+(C*ASP).toFixed(2)+' / '+R+';--cols:'+C;
-  var wrapStyle='max-width:min(760px,calc((100dvh - '+(narrow?280:290)+'px) * '+(C*ASP/R).toFixed(3)+'));';
+  function setWord(){word=list[ri].w.toLowerCase();L=word.length;queue=[];wordDrops=0;need+=L;refill()}
+  function take(){if(queue.length<3)refill();return queue.shift()}
+  var stepMs=function(){return Math.max(420,900-done*60)*(reduceMotion?1.3:1)};
+  var wrapStyle='max-width:min(620px,calc((100dvh - '+(narrow?380:290)+'px) * '+(C/R).toFixed(3)+'));';
   function landRow(c){for(var r=0;r<R;r++)if(grid[r][c])return r-1;return R-1}
   function pos(r,c){return'left:'+(c*100/C)+'%;top:'+(r*100/R)+'%;width:'+(100/C)+'%;height:'+(100/R)+'%'}
-  function tileHTML(t,r,c,cls){return'<span class="tt-tile '+t.k+(cls||'')+'" style="'+pos(r,c)+'" aria-hidden="true"><b>'+esc(t.t)+'</b></span>'}
-  function upd(){setStats('짝 '+cleared+'/'+GOAL)}
+  function tileHTML(ch,r,c,cls){return'<span class="tt-tile ch'+(cls||'')+'" style="'+pos(r,c)+'" aria-hidden="true"><b>'+esc(ch)+'</b></span>'}
+  function upd(){setStats('낱말 '+done+'/'+N)}
   function draw(marks){keepFocus(stage,function(){
     var h='';
     for(var r=0;r<R;r++)for(var c=0;c<C;c++)if(grid[r][c])h+=tileHTML(grid[r][c],r,c,marks&&marks[r+','+c]?' vanish':'');
-    if(fall){var lr=landRow(fall.c);if(lr>fall.r)h+='<span class="tt-ghost" style="'+pos(lr,fall.c)+'" aria-hidden="true"></span>';h+=tileHTML(fall.t,fall.r,fall.c,' fall')}
+    if(fall){var lr=landRow(fall.c);if(lr>fall.r)h+='<span class="tt-ghost" style="'+pos(lr,fall.c)+'" aria-hidden="true"></span>';h+=tileHTML(fall.ch,fall.r,fall.c,' fall')}
     for(var cc=0;cc<C;cc++)h+='<button class="tt-col" data-col="'+cc+'" data-key="col'+cc+'" style="left:'+(cc*100/C)+'%;width:'+(100/C)+'%" aria-label="'+(cc+1)+'번째 줄로 떨어뜨리기"></button>';
     stage.querySelector('#ttBoard').innerHTML=h;
-    stage.querySelector('#ttNext').innerHTML=tileHTML(next,0,0).replace(/style="[^"]*"/,'');
-    stage.querySelector('#ttNow').textContent=fall?(fall.t.k==='w'?'낱말 ':'뜻 ')+fall.t.t+', '+(fall.c+1)+'번째 줄':'';
+    /* after twice as many letters as the word has, the first letter shows as a hint */
+    var hint=wordDrops>L*2;
+    stage.querySelector('#ttMean').textContent=list[ri]?list[ri].m:'';
+    stage.querySelector('#ttSlots').innerHTML=word.split('').map(function(ch,i){return'<span>'+(hint&&i===0?esc(ch):'')+'</span>'}).join('');
+    stage.querySelector('#ttNext').innerHTML=(fall?[fall.ch]:[]).concat(queue.slice(0,2)).map(function(ch){return'<span>'+esc(ch)+'</span>'}).join('');
+    stage.querySelector('#ttNow').textContent=fall?'떨어지는 글자 '+fall.ch+', '+(fall.c+1)+'번째 줄':'';
   });fitAll(stage,'.tt-tile b');upd()}
-  stage.innerHTML='<div class="tt"><div class="tt-wrap" style="'+wrapStyle+'"><div class="tt-board" id="ttBoard" style="'+boardStyle+'"></div>'+
-    '<div class="bl-start" id="ttStart"><p>떨어지는 블록을 짝 위나 옆에 놓아 없애요. 짝 '+GOAL+'개를 맞추면 이겨요!</p><button class="btn primary" id="ttGo">'+icon('play','fill')+'시작하기<span class="kbd hide-sm">Enter</span></button></div></div>'+
-    '<div class="tt-side"><div class="tt-next"><small>다음 블록</small><div id="ttNext"></div></div><div class="tt-next"><small>떨어지는 블록</small><b id="ttNow" aria-live="polite" style="font-size:15px"></b></div>'+
+  stage.innerHTML='<div class="tt"><div class="tt-wrap" style="'+wrapStyle+'"><div class="tt-board" id="ttBoard" style="aspect-ratio:'+C+' / '+R+';--cols:'+C+'"></div>'+
+    '<div class="bl-start" id="ttStart"><p>뜻을 보고, 섞여서 떨어지는 글자를 가로 한 줄에 철자 순서대로 놓아요. 낱말 '+N+'개를 완성해 보세요!</p><button class="btn primary" id="ttGo">'+icon('play','fill')+'시작하기<span class="kbd hide-sm">Enter</span></button></div></div>'+
+    '<div class="tt-side"><div class="tt-next tt-target"><small>이 뜻의 낱말</small><b class="mean" id="ttMean"></b><div class="tt-slots" id="ttSlots" aria-hidden="true"></div></div>'+
+    '<div class="tt-next"><small>떨어지는 글자 · 다음 글자</small><div class="tt-nexts" id="ttNext" aria-hidden="true"></div><span class="sr" id="ttNow" aria-live="polite"></span></div>'+
     '<div class="tt-pad"><button class="btn" data-tt="left" aria-label="왼쪽으로">←</button><button class="btn" data-tt="drop" aria-label="바로 떨어뜨리기">↓</button><button class="btn" data-tt="right" aria-label="오른쪽으로">→</button></div></div></div>';
   function spawn(){
     if(!alive)return;
     var c=Math.floor(C/2);
     if(grid[0][c]){lose();return}
-    fall={t:next,c:c,r:0};next=makeNext();acc=0;draw();
+    fall={ch:take(),c:c,r:0};drops++;wordDrops++;acc=0;draw();
   }
   function move(dx){if(!fall||busy)return;var nc=fall.c+dx;if(nc<0||nc>=C||grid[fall.r][nc])return;fall.c=nc;sfx('tap');draw()}
   function down(){if(!fall||busy)return;if(fall.r+1<R&&!grid[fall.r+1][fall.c]){fall.r++;draw()}else land()}
@@ -1601,38 +1704,36 @@ function gTetris(stage,setStats){
     var step=c>fall.c?1:-1;while(fall.c!==c&&!grid[fall.r][fall.c+step])fall.c+=step;
     drop();
   }
-  function land(){var f=fall;fall=null;grid[f.r][f.c]=f.t;sfx('place');resolve(1,f)}
-  function resolve(chain,landed){
-    var marks={},pairs=0,rows=0,shown=null;
-    for(var r=0;r<R;r++)for(var c=0;c<C;c++){
-      var t=grid[r][c];if(!t)continue;
-      [[0,1],[1,0]].forEach(function(d){var r2=r+d[0],c2=c+d[1];if(r2<R&&c2<C&&isPair(t,grid[r2][c2])&&!marks[r+','+c]&&!marks[r2+','+c2]){marks[r+','+c]=marks[r2+','+c2]=1;pairs++;shown=t}});
+  function land(){var f=fall;fall=null;grid[f.r][f.c]=f.ch;sfx('place');resolve()}
+  function resolve(){
+    var marks={},hit=false,rows=0,r,c;
+    /* the word read left to right anywhere in a row, old letters included */
+    for(r=0;r<R&&!hit;r++){
+      var at=grid[r].map(function(t){return t||'.'}).join('').indexOf(word);
+      if(at>=0){hit=true;for(c=at;c<at+L;c++)marks[r+','+c]=1}
     }
-    for(r=0;r<R;r++){if(grid[r].every(Boolean)){rows++;for(c=0;c<C;c++)marks[r+','+c]=1}}
-    if(!pairs&&!rows){
-      if(chain===1)misses++;
-      busy=false;draw();
-      if(cleared>=GOAL)win();else timers.push(setTimeout(spawn,150));
-      return;
-    }
-    busy=true;draw(marks);sfx(chain>1||rows?'merge':'ok');
-    if(shown){var w=shown.k==='w'?shown.t:ws[shown.id].w,g=document.createElement('span');g.className='gain';g.setAttribute('aria-hidden','true');
-      g.textContent=(chain>1?'연쇄! ':'')+w+' = '+ws[shown.id].m;stage.querySelector('.tt-wrap').appendChild(g);timers.push(setTimeout(function(){g.remove()},1000))}
-    if(rows)toast('한 줄을 다 채워서 지웠어요!');
+    for(r=0;r<R;r++)if(grid[r].every(Boolean)){rows++;for(c=0;c<C;c++)marks[r+','+c]=1}
+    if(!hit&&!rows){busy=false;draw();timers.push(setTimeout(spawn,120));return}
+    busy=true;draw(marks);
+    if(hit){
+      sfx('ok');say(word);done++;
+      var g=document.createElement('span');g.className='gain';g.setAttribute('aria-hidden','true');g.textContent=word+' = '+list[ri].m;
+      stage.querySelector('.tt-wrap').appendChild(g);timers.push(setTimeout(function(){g.remove()},1100));
+    }else{sfx('merge');toast('한 줄이 꽉 차서 지웠어요')}
     timers.push(setTimeout(function(){
       for(var k in marks){var p=k.split(',');grid[+p[0]][+p[1]]=null}
-      cleared+=pairs;
-      /* everything above falls down */
+      /* letters above fall into the gaps */
       for(var c=0;c<C;c++){var col=[];for(var r=R-1;r>=0;r--)if(grid[r][c])col.push(grid[r][c]);for(r=R-1;r>=0;r--)grid[r][c]=col[R-1-r]||null}
-      draw();timers.push(setTimeout(function(){resolve(chain+1)},180));
-    },280));
+      if(hit){ri++;if(ri>=N){win();return}setWord()}
+      draw();timers.push(setTimeout(resolve,200));
+    },320));
   }
   function stop(){alive=false;clearInterval(ticker);timers.forEach(clearTimeout)}
-  function win(){stop();finish('tetris',misses<=6?3:misses<=14?2:1,'짝 '+cleared+'개를 맞췄어요. 짝 없이 놓은 블록은 '+misses+'개예요.')}
-  function lose(){stop();sfx('lose');finish('tetris',1,'블록이 맨 위까지 쌓였어요. 짝 '+cleared+'개를 맞췄어요.')}
+  function win(){stop();finish('tetris',done===N&&drops<=need*1.7?3:done>=N-2?2:1,'낱말 '+done+'개를 철자대로 완성했어요. 글자는 '+drops+'개 떨어뜨렸어요.')}
+  function lose(){stop();sfx('lose');finish('tetris',done>=N-2?2:1,'글자가 맨 위까지 쌓였어요. 낱말 '+done+'개를 완성했어요.')}
   var ticker=setInterval(function(){if(!started||busy||!fall)return;acc+=50;if(acc>=stepMs()){acc=0;down()}},50);
   function begin(){if(started)return;started=true;stage.querySelector('#ttStart').remove();sfx('start');playMode();spawn()}
-  draw();
+  setWord();draw();
   stage.querySelector('#ttGo').onclick=begin;stage.querySelector('#ttGo').focus({preventScroll:true});
   stage.onclick=function(e){
     if(!started)return;
@@ -1648,7 +1749,7 @@ function gTetris(stage,setStats){
     if(e.key===' '||e.key==='ArrowUp'){drop();return true}
     return false;
   };
-  if(LOCAL)window.__nmGame={tetris:function(){return{grid:grid,fall:fall,busy:busy,C:C,R:R}}};
+  if(LOCAL)window.__nmGame={tetris:function(){return{grid:grid,fall:fall,busy:busy,C:C,R:R,word:word}}};
   cleanup=stop;
 }
 
@@ -1872,13 +1973,9 @@ function gLadder(stage,setStats){
         g+='<span class="'+cls+'"'+st+'>'+esc(ch)+'</span>';
       }
     }
-    var kb=['qwertyuiop','asdfghjkl','zxcvbnm'].map(function(row,ri2){
-      var h=row.split('').map(function(k){return'<button class="ld-key '+(keys[k]||'')+'" data-k="'+k+'" data-key="k'+k+'" aria-label="'+k+(keys[k]==='g'?', 맞은 자리':keys[k]==='y'?', 다른 자리':keys[k]==='x'?', 없는 글자':'')+'">'+k+'</button>'}).join('');
-      if(ri2===2)h='<button class="ld-key wide" data-k="enter" data-key="kenter">확인</button>'+h+'<button class="ld-key wide" data-k="back" data-key="kback" aria-label="한 글자 지우기">⌫</button>';
-      return'<div class="ld-krow">'+h+'</div>';
-    }).join('');
+    var kb=keyboardHTML(keys,'확인');
     stage.innerHTML='<div class="ld"><div class="ld-q"><small>이 뜻의 낱말은?</small><b>'+esc(list[ri].m)+'</b><span class="tag">'+L+'글자</span>'+(hint?'<span class="tag">첫 글자 '+esc(word[0])+'</span>':'')+'</div>'+
-      '<div class="ld-main"><div class="ld-grid" style="--n:'+L+'" role="grid" aria-label="'+(MAXR-rows.length)+'번 더 쓸 수 있어요">'+g+'</div><div class="ld-keys">'+kb+'</div></div></div>';
+      '<div class="ld-main"><div class="ld-grid" style="--n:'+L+'" role="grid" aria-label="'+(MAXR-rows.length)+'번 더 쓸 수 있어요">'+g+'</div>'+kb+'</div></div>';
   });upd()}
   function press(k){
     if(busy)return;bad=false;fresh=-1;
@@ -1985,6 +2082,367 @@ function gMole(stage,setStats){
   };
   if(LOCAL)window.__nmGame={mole:function(){return{target:target&&target.w,up:holes.map(function(h){return h.up&&!h.lock?h.t.w:null})}}};
   cleanup=function(){alive=false;clearInterval(tick);timers.forEach(clearTimeout)};
+}
+
+/* crossword layout: the longest word first, then each word crosses one already placed.
+   letters never touch side by side unless they share a crossing; the fullest, tightest of many tries wins */
+function buildCrossword(words,maxW,maxH,want){
+  var best=null;
+  for(var t=0;t<40;t++){
+    var order=shuffle(words.slice()).sort(function(a,b){return b.w.length-a.w.length});
+    order=order.slice(0,1).concat(shuffle(order.slice(1)));
+    var cells={},used=[],box=null;
+    var key=function(r,c){return r+','+c};
+    var fits=function(w,r,c,d){
+      var dr=d==='a'?0:1,dc=d==='a'?1:0,L=w.length,cross=0;
+      if(cells[key(r-dr,c-dc)]||cells[key(r+dr*L,c+dc*L)])return -1;
+      for(var i=0;i<L;i++){
+        var rr=r+dr*i,cc=c+dc*i,x=cells[key(rr,cc)];
+        if(x){if(x.ch!==w[i]||x[d])return -1;cross++}
+        else if(cells[key(rr+dc,cc+dr)]||cells[key(rr-dc,cc-dr)])return -1;
+      }
+      var r0=Math.min(box.r0,r),r1=Math.max(box.r1,r+dr*(L-1)),c0=Math.min(box.c0,c),c1=Math.max(box.c1,c+dc*(L-1));
+      if(r1-r0+1>maxH||c1-c0+1>maxW)return -1;
+      return cross;
+    };
+    var put=function(e){
+      var dr=e.d==='a'?0:1,dc=e.d==='a'?1:0,L=e.w.length;
+      for(var i=0;i<L;i++){var k=key(e.r+dr*i,e.c+dc*i);if(!cells[k])cells[k]={ch:e.w[i]};cells[k][e.d]=true}
+      var b={r0:e.r,r1:e.r+dr*(L-1),c0:e.c,c1:e.c+dc*(L-1)};
+      box=box?{r0:Math.min(box.r0,b.r0),r1:Math.max(box.r1,b.r1),c0:Math.min(box.c0,b.c0),c1:Math.max(box.c1,b.c1)}:b;
+      used.push(e);
+    };
+    if(order[0].w.length>maxW)continue;
+    put({w:order[0].w,m:order[0].m,r:0,c:0,d:'a'});
+    for(var i=1;i<order.length&&used.length<want;i++){
+      var w=order[i].w,opts=[];
+      Object.keys(cells).forEach(function(k){
+        var p=k.split(','),r=+p[0],c=+p[1],ch=cells[k].ch;
+        for(var j=0;j<w.length;j++)if(w[j]===ch)['a','d'].forEach(function(d){
+          var sr=d==='a'?r:r-j,sc=d==='a'?c-j:c,x=fits(w,sr,sc,d);
+          if(x>0)opts.push({r:sr,c:sc,d:d,x:x});
+        });
+      });
+      if(!opts.length)continue;
+      var mx=Math.max.apply(null,opts.map(function(o){return o.x})),o=rnd(opts.filter(function(o){return o.x===mx}));
+      put({w:w,m:order[i].m,r:o.r,c:o.c,d:o.d});
+    }
+    var area=(box.r1-box.r0+1)*(box.c1-box.c0+1);
+    if(!best||used.length>best.used.length||(used.length===best.used.length&&area<best.area))best={used:used,box:box,area:area};
+  }
+  var b=best.box,ents=best.used.map(function(e){return{w:e.w,m:e.m,r:e.r-b.r0,c:e.c-b.c0,d:e.d}});
+  /* numbers go to every start cell in reading order */
+  var starts={};ents.forEach(function(e){starts[e.r*100+e.c]=1});
+  var keys=Object.keys(starts).map(Number).sort(function(x,y){return x-y}),num={};
+  keys.forEach(function(k,i){num[k]=i+1});
+  ents.forEach(function(e){e.n=num[e.r*100+e.c]});
+  ents.sort(function(x,y){return x.n-y.n||(x.d==='a'?-1:1)});
+  return{ents:ents,rows:b.r1-b.r0+1,cols:b.c1-b.c0+1};
+}
+
+/* 13. crossword: clues are the Korean meanings only; type the English words into the grid */
+function gCross(stage,setStats){
+  var narrow=innerWidth<600;
+  var pool=pick(crossWords(),14).map(function(w){return{w:w.w.toLowerCase(),m:w.m}});
+  var cw=buildCrossword(pool,narrow?9:13,narrow?11:10,narrow?7:9);
+  var ents=cw.ents,R=cw.rows,C=cw.cols,cells={};
+  ents.forEach(function(e,ei){
+    var dr=e.d==='a'?0:1,dc=e.d==='a'?1:0;e.cells=[];e.done=false;
+    for(var i=0;i<e.w.length;i++){var k=(e.r+dr*i)+','+(e.c+dc*i);if(!cells[k])cells[k]={ch:e.w[i],v:'',bad:false,rev:false,ents:{}};cells[k].ents[e.d]=ei;e.cells.push(k)}
+    cells[e.cells[0]].n=e.n;
+  });
+  var sel=ents[0].cells[0],dir=ents[0].d,checks=0,hints=0,done=0,over=false,timers=[];
+  function other(d){return d==='a'?'d':'a'}
+  function curEnt(){var x=cells[sel];if(x.ents[dir]===undefined)dir=other(dir);return ents[x.ents[dir]]}
+  function upd(){setStats('낱말 '+done+'/'+ents.length)}
+  function cellSize(){var sw=stage.clientWidth||innerWidth-40,side=innerWidth>=900?350:0;return Math.max(22,Math.min(46,Math.floor((sw-side-24)/C)-2,Math.floor((innerHeight-(narrow?300:320))/R)-2))}
+  function draw(){keepFocus(stage,function(){
+    var e=curEnt(),inWord={},g='';e.cells.forEach(function(k){inWord[k]=1});
+    for(var r=0;r<R;r++)for(var c=0;c<C;c++){
+      var k=r+','+c,x=cells[k];
+      if(!x){g+='<span aria-hidden="true"></span>';continue}
+      var ok=(x.ents.a!==undefined&&ents[x.ents.a].done)||(x.ents.d!==undefined&&ents[x.ents.d].done);
+      g+='<button class="cw-cell nav'+(k===sel?' sel':inWord[k]?' word':'')+(ok?' ok':'')+(x.bad?' bad':'')+(x.rev?' rev':'')+'" data-rc="'+k+'" data-key="c'+k+'" aria-label="'+(x.n?x.n+'번, ':'')+(r+1)+'행 '+(c+1)+'열, '+(x.v||'빈칸')+'">'+(x.n?'<span class="n">'+x.n+'</span>':'')+esc(x.v)+'</button>';
+    }
+    function list(d,title){return'<h3>'+title+'</h3><ol>'+ents.map(function(en,i){
+      if(en.d!==d)return'';
+      return'<li><button class="cw-clue nav'+(en===e?' cur':'')+(en.done?' done':'')+'" data-ent="'+i+'" data-key="e'+i+'"><b>'+en.n+'</b><span>'+esc(en.m)+' <small>('+en.w.length+'글자)</small>'+(en.done?' <i>'+esc(en.w)+'</i>':'')+'</span></button></li>'}).join('')+'</ol>'}
+    stage.innerHTML='<div class="cw"><div class="cw-left"><p class="cw-bar" aria-live="polite"><b>'+e.n+' '+(e.d==='a'?'가로':'세로')+'</b> '+esc(e.m)+' <small>('+e.w.length+'글자)</small></p>'+
+      '<div class="cw-grid" style="--cols:'+C+';--cell:'+cellSize()+'px">'+g+'</div>'+
+      keyboardHTML(null,'가로/세로')+'</div>'+
+      '<div class="cw-clues"><div class="cw-tools"><button class="btn small nav" data-cw="check" data-key="check">'+icon('check')+'확인</button><button class="btn small nav" data-cw="hint" data-key="hint">'+icon('bulb')+'한 글자 보기</button></div>'+list('a','가로')+list('d','세로')+'</div></div>';
+  });upd()}
+  function step(delta){var e=curEnt(),i=e.cells.indexOf(sel)+delta;if(i>=0&&i<e.cells.length)sel=e.cells[i]}
+  function judge(){
+    var fresh=[];
+    ents.forEach(function(e){if(!e.done&&e.cells.every(function(k){return cells[k].v===cells[k].ch})){e.done=true;done++;fresh.push(e)}});
+    if(!fresh.length)return;
+    sfx('ok');say(fresh[0].w);toast(fresh[0].w+' = '+fresh[0].m);
+    if(done===ents.length){over=true;timers.push(setTimeout(function(){var pen=checks+hints;finish('cross',pen<=1?3:pen<=5?2:1,'낱말 '+ents.length+'개로 십자말풀이를 완성했어요. 확인 '+checks+'번, 한 글자 보기 '+hints+'번.')},900))}
+  }
+  function type(ch){if(over)return;var x=cells[sel];if(!x.rev){x.v=ch;x.bad=false}sfx('tap');judge();step(1);draw()}
+  function back(){
+    if(over)return;var x=cells[sel];
+    if(x.v&&!x.rev){x.v='';x.bad=false}else{step(-1);var y=cells[sel];if(!y.rev){y.v='';y.bad=false}}
+    draw();
+  }
+  function turn(){var x=cells[sel];if(x.ents[other(dir)]!==undefined){dir=other(dir);draw()}}
+  function arrow(dr,dc){
+    var p=sel.split(','),k=(+p[0]+dr)+','+(+p[1]+dc);
+    if(!cells[k])return;sel=k;var want=dr?'d':'a';if(cells[k].ents[want]!==undefined)dir=want;draw();
+  }
+  function check(){
+    if(over)return;checks++;var wrong=0;
+    Object.keys(cells).forEach(function(k){var x=cells[k];if(x.v&&x.v!==x.ch){x.bad=true;wrong++}});
+    sfx(wrong?'bad':'ok');toast(wrong?'틀린 글자 '+wrong+'개를 빨갛게 표시했어요':'지금까지 쓴 글자는 모두 맞아요');draw();
+  }
+  function hint(){
+    if(over)return;var e=curEnt(),x=cells[sel];
+    if(x.v===x.ch){var k=e.cells.filter(function(k){return cells[k].v!==cells[k].ch})[0];if(!k)return;sel=k;x=cells[k]}
+    x.v=x.ch;x.rev=true;x.bad=false;hints++;sfx('hint');judge();draw();
+  }
+  draw();
+  stage.onclick=function(e){
+    var c=e.target.closest('[data-rc]');
+    if(c){var k=c.dataset.rc;if(k===sel)turn();else{sel=k;if(cells[k].ents[dir]===undefined)dir=other(dir);sfx('select');draw()}return}
+    var en=e.target.closest('[data-ent]');
+    if(en){var t=ents[+en.dataset.ent];dir=t.d;sel=t.cells.filter(function(k){return!cells[k].v})[0]||t.cells[0];sfx('select');draw();return}
+    var b=e.target.closest('[data-cw]');if(b){if(b.dataset.cw==='check')check();else hint();return}
+    var kk=e.target.closest('[data-k]');
+    if(kk){var v=kk.dataset.k;if(v==='enter')turn();else if(v==='back')back();else type(v)}
+  };
+  keyHandler=function(e){
+    if(e.target&&e.target.closest&&e.target.closest('[data-cw],[data-ent]')&&(e.key==='Enter'||e.key===' '))return false;
+    if(/^[a-zA-Z]$/.test(e.key)){type(e.key.toLowerCase());return true}
+    if(e.key==='Backspace'){back();return true}
+    if(e.key===' '||e.key==='Enter'){turn();return true}
+    var A={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];
+    if(A){arrow(A[0],A[1]);return true}
+    return false;
+  };
+  if(LOCAL)window.__nmGame={cross:function(){return{sel:sel,ents:ents.map(function(e){return{w:e.w,d:e.d,done:e.done,cells:e.cells,v:e.cells.map(function(k){return cells[k].v})}}),done:done}}};
+  cleanup=function(){timers.forEach(clearTimeout)};
+}
+
+/* 14. word search: find the English words from their meanings. they run in all eight directions, backwards too */
+function gSearch(stage,setStats){
+  var narrow=innerWidth<600,C=narrow?9:12,R=narrow?11:9,maxL=Math.min(C,R);
+  var D=[[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]];
+  var grid=[],r,c,words=[];for(r=0;r<R;r++)grid.push(new Array(C).fill(''));
+  pick(crossWords().filter(function(w){return w.w.length<=maxL}),12).sort(function(a,b){return b.w.length-a.w.length}).forEach(function(w){
+    if(words.length>=(narrow?7:8))return;
+    var s=w.w.toLowerCase();
+    for(var t=0;t<300;t++){
+      var d=rnd(D),r0=Math.floor(Math.random()*R),c0=Math.floor(Math.random()*C),r1=r0+d[0]*(s.length-1),c1=c0+d[1]*(s.length-1);
+      if(r1<0||r1>=R||c1<0||c1>=C)continue;
+      var ok=true,i;for(i=0;i<s.length;i++){var ch=grid[r0+d[0]*i][c0+d[1]*i];if(ch&&ch!==s[i]){ok=false;break}}
+      if(!ok)continue;
+      for(i=0;i<s.length;i++)grid[r0+d[0]*i][c0+d[1]*i]=s[i];
+      words.push({w:s,m:w.m,r0:r0,c0:c0,r1:r1,c1:c1,found:false});return;
+    }
+  });
+  /* filler leans on the hidden words' own letters so the real words don't stand out */
+  var fill=words.map(function(w){return w.w}).join('')+'abcdefghijklmnopqrstuvwxyz';
+  for(r=0;r<R;r++)for(c=0;c<C;c++)if(!grid[r][c])grid[r][c]=fill.charAt(Math.floor(Math.random()*fill.length));
+  var COLORS=['var(--melon)','var(--emerald)','var(--canary)','var(--royal)','var(--lime)','#9B7FD1','#E58E57','#4FB3BF'];
+  words.forEach(function(w,i){w.color=COLORS[i%COLORS.length]});
+  shuffle(words);
+  var anchor=null,down=null,hints=3,used=0,mistakes=0,found=0,cell=36,start=Date.now(),over=false,timers=[];
+  var tick=setInterval(upd,1000);
+  function time(){var s=Math.floor((Date.now()-start)/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+  function upd(){setStats('찾음 '+found+'/'+words.length+' · '+time())}
+  function size(){var sw=stage.clientWidth||innerWidth-40,side=innerWidth>=900?300:0;return Math.max(24,Math.min(48,Math.floor((sw-side-44)/C),Math.floor((innerHeight-(narrow?300:250))/R)))}
+  function center(r,c){return[8+c*cell+cell/2,8+r*cell+cell/2]}
+  function seg(a,b,c2,d,color){var p=center(a,b),q=center(c2,d);return'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+color+'" stroke-width="'+(cell*.74).toFixed(1)+'"/>'}
+  function lines(extra){
+    var s=stage.querySelector('.ws-lines');if(!s)return;
+    var h=words.filter(function(w){return w.found}).map(function(w){return seg(w.r0,w.c0,w.r1,w.c1,w.color)}).join('');
+    if(extra)h+=seg(extra[0],extra[1],extra[2],extra[3],'var(--ink-soft)');
+    s.innerHTML=h;
+  }
+  function draw(){cell=size();keepFocus(stage,function(){
+    var g='';
+    for(var r=0;r<R;r++)for(var c=0;c<C;c++)g+='<button class="ws-cell nav'+(anchor&&anchor[0]===r&&anchor[1]===c?' anchor':'')+'" data-r="'+r+'" data-c="'+c+'" data-key="w'+r+'_'+c+'" aria-label="'+(r+1)+'행 '+(c+1)+'열 '+grid[r][c]+'">'+grid[r][c]+'</button>';
+    stage.innerHTML='<div class="ws"><div class="ws-board" style="--cols:'+C+';--cell:'+cell+'px"><svg class="ws-lines" aria-hidden="true"></svg>'+g+'</div>'+
+      '<div class="cw-clues ws-side"><h3>뜻을 보고 찾아요</h3><ol>'+words.map(function(w){return'<li class="cw-clue'+(w.found?' done':'')+'"><span>'+esc(w.m)+' <small>('+w.w.length+'글자)</small>'+(w.found?' <i>'+esc(w.w)+'</i>':'')+'</span></li>'}).join('')+'</ol>'+
+      '<div class="tools" style="margin-top:4px"><button class="btn small nav" data-ws="hint" data-key="hint"'+(hints?'':' disabled')+'>'+icon('bulb')+'힌트 '+hints+'번</button></div></div></div>';
+  });lines();upd()}
+  function judge(r0,c0,r1,c1){
+    var n=Math.max(Math.abs(r1-r0),Math.abs(c1-c0));
+    if(!n)return;
+    if(!(r0===r1||c0===c1||Math.abs(r1-r0)===Math.abs(c1-c0))){sfx('bad');toast('곧은 줄로만 이을 수 있어요');return}
+    var dr=Math.sign(r1-r0),dc=Math.sign(c1-c0),s='';
+    for(var i=0;i<=n;i++)s+=grid[r0+dr*i][c0+dc*i];
+    var rev=s.split('').reverse().join(''),w=words.filter(function(x){return!x.found&&(x.w===s||x.w===rev)})[0];
+    if(!w){mistakes++;sfx('bad');return}
+    w.found=true;w.r0=r0;w.c0=c0;w.r1=r1;w.c1=c1;found++;sfx('ok');say(w.w);toast(w.w+' = '+w.m);
+    if(found===words.length){over=true;clearInterval(tick);
+      timers.push(setTimeout(function(){finish('search',used===0&&mistakes<=4?3:used<=2&&mistakes<=10?2:1,time()+' 만에 낱말 '+words.length+'개를 모두 찾았어요. 힌트 '+used+'번, 잘못 이은 줄 '+mistakes+'번.')},800))}
+  }
+  function cellAt(x,y){var el=document.elementFromPoint(x,y);el=el&&el.closest&&el.closest('.ws-cell');return el?[+el.dataset.r,+el.dataset.c]:null}
+  draw();
+  /* drag from the first letter to the last, or tap the first letter and then the last */
+  stage.addEventListener('pointerdown',function(e){var p=e.target.closest('.ws-cell');if(!p||over)return;down=[+p.dataset.r,+p.dataset.c];e.preventDefault()});
+  stage.addEventListener('pointermove',function(e){if(!down)return;var p=cellAt(e.clientX,e.clientY);if(p)lines([down[0],down[1],p[0],p[1]])});
+  stage.addEventListener('pointerup',function(e){
+    if(!down)return;var a=down,p=cellAt(e.clientX,e.clientY)||a;down=null;
+    if(p[0]===a[0]&&p[1]===a[1]){
+      if(!anchor){anchor=a;sfx('select');draw();return}
+      var s=anchor;anchor=null;if(!(s[0]===a[0]&&s[1]===a[1]))judge(s[0],s[1],a[0],a[1]);draw();return;
+    }
+    anchor=null;judge(a[0],a[1],p[0],p[1]);draw();
+  });
+  stage.onclick=function(e){
+    var h=e.target.closest('[data-ws]');
+    if(h){
+      if(!hints||over)return;var w=rnd(words.filter(function(x){return!x.found}));if(!w)return;
+      hints--;used++;sfx('hint');draw();var el=stage.querySelector('[data-r="'+w.r0+'"][data-c="'+w.c0+'"]');if(el)el.classList.add('hint');return;
+    }
+    /* keyboard Enter on a letter works like a tap */
+    var p=e.target.closest('.ws-cell');if(!p||e.detail!==0||over)return;
+    var a=[+p.dataset.r,+p.dataset.c];
+    if(!anchor){anchor=a;sfx('select');draw();return}
+    var s=anchor;anchor=null;judge(s[0],s[1],a[0],a[1]);draw();
+  };
+  keyHandler=function(e){return spatialNav(stage,e)};
+  var onResize=function(){if(!over)draw()};window.addEventListener('resize',onResize);
+  if(LOCAL)window.__nmGame={search:function(){return{words:words.map(function(w){return{w:w.w,r0:w.r0,c0:w.c0,r1:w.r1,c1:w.c1,found:w.found}})}}};
+  cleanup=function(){clearInterval(tick);timers.forEach(clearTimeout);window.removeEventListener('resize',onResize)};
+}
+
+/* 15. letter join (2048 style): slide the whole board; two pieces that meet join when together they form part of the word.
+   two copies of the same piece that do not fit together cancel out. finish the word to move on */
+function gJoin(stage,setStats){
+  var list=pick(snakeWords().filter(function(w){return w.w.length>=3&&w.w.length<=6}),6),N=list.length,S=4;
+  var ri=0,word='',board=[],uid=0,moves=0,solved=0,fails=0,resets=0,busy=false,decoys=[],fresh={},timers=[];
+  var ABC='abcdefghijklmnopqrstuvwxyz'.split('');
+  function setWord(){word=list[ri].w.toLowerCase();board=new Array(S*S).fill(null);decoys=pick(ABC.filter(function(ch){return word.indexOf(ch)<0}),2);spawn();spawn();draw()}
+  /* new pieces are mostly letters the board still lacks, sometimes any letter of the word, now and then a stray */
+  function spawn(){
+    var empty=[];board.forEach(function(t,i){if(!t)empty.push(i)});if(!empty.length)return;
+    var need=word.split('');
+    board.forEach(function(t){if(t&&word.indexOf(t.s)>=0)t.s.split('').forEach(function(ch){var k=need.indexOf(ch);if(k>=0)need.splice(k,1)})});
+    var x=Math.random(),ch=need.length&&x<.75?rnd(need):x<.88?rnd(word.split('')):rnd(decoys);
+    var t={s:ch,u:++uid};board[rnd(empty)]=t;fresh[t.u]=1;
+  }
+  function slide(b,dir){
+    var nb=new Array(S*S).fill(null),joined=[],moved=false;
+    for(var line=0;line<S;line++){
+      var idx=[];
+      for(var k=0;k<S;k++){var r=dir==='left'||dir==='right'?line:dir==='up'?k:S-1-k,c=dir==='up'||dir==='down'?line:dir==='left'?k:S-1-k;idx.push(r*S+c)}
+      var tiles=idx.map(function(i){return b[i]}).filter(Boolean),out=[];
+      for(var i=0;i<tiles.length;i++){
+        var a=tiles[i],n=tiles[i+1];
+        if(n){
+          /* read in board order: left before right, top before bottom */
+          var j=dir==='left'||dir==='up'?a.s+n.s:n.s+a.s;
+          if(word.indexOf(j)>=0){var t={s:j,u:++uid};out.push(t);joined.push(t);i++;continue}
+          if(a.s===n.s){i++;continue}
+        }
+        out.push(a);
+      }
+      out.forEach(function(t,k2){nb[idx[k2]]=t});
+    }
+    for(var q=0;q<S*S;q++)if(nb[q]!==b[q])moved=true;
+    return{b:nb,moved:moved,joined:joined};
+  }
+  function canMove(){return['left','right','up','down'].some(function(d){return slide(board,d).moved})}
+  function upd(){setStats('낱말 '+Math.min(ri+1,N)+'/'+N+' · 완성 '+solved)}
+  function draw(){keepFocus(stage,function(){
+    stage.innerHTML='<div class="jn"><div class="sn-q"><small>이 뜻의 낱말을 완성해요</small><b class="jn-mean">'+esc(list[ri].m)+'</b><span class="tag">'+word.length+'글자</span></div>'+
+      '<div class="jn-board" id="jnBoard" aria-label="글자 조각 판">'+board.map(function(t){
+        return t?'<span class="jn-tile n'+Math.min(t.s.length,6)+(fresh[t.u]?' pop':'')+'"><b>'+esc(t.s)+'</b></span>':'<span class="jn-cell"></span>';
+      }).join('')+'</div>'+
+      '<div class="sn-pad jn-pad" role="group" aria-label="미는 방향"><button class="btn up" data-dir="up" aria-label="위로 밀기">↑</button><button class="btn" data-dir="left" aria-label="왼쪽으로 밀기">←</button><button class="btn" data-dir="down" aria-label="아래로 밀기">↓</button><button class="btn" data-dir="right" aria-label="오른쪽으로 밀기">→</button></div>'+
+      '<div class="tools" style="margin-top:0"><button class="btn small nav" data-jn="reset" data-key="reset">'+icon('undo')+'이 낱말 처음부터</button></div></div>';
+  });fresh={};fitAll(stage,'.jn-tile b','.jn-tile');upd()}
+  function gain(text){var w=stage.querySelector('.jn-board');if(!w)return;var g=document.createElement('span');g.className='gain';g.setAttribute('aria-hidden','true');g.textContent=text;w.appendChild(g);timers.push(setTimeout(function(){g.remove()},1100))}
+  function next(){busy=false;ri++;if(ri>=N){end();return}setWord()}
+  function move(dir){
+    if(busy)return;
+    var r=slide(board,dir);
+    if(!r.moved){sfx('bad');var bd=stage.querySelector('#jnBoard');if(bd){bd.classList.remove('shake');void bd.offsetWidth;bd.classList.add('shake')}return}
+    board=r.b;moves++;r.joined.forEach(function(t){fresh[t.u]=1});
+    if(board.some(function(t){return t&&t.s===word})){busy=true;solved++;sfx('ok');say(word);draw();gain(word+' = '+list[ri].m);timers.push(setTimeout(next,1200));return}
+    sfx(r.joined.length?'merge':'tap');spawn();draw();
+    if(!canMove()){busy=true;fails++;sfx('lose');say(word);toast('더 밀 수 없어요. 정답은 '+word+'예요');timers.push(setTimeout(next,2200))}
+  }
+  function end(){finish('join',solved===N&&fails===0&&resets<=1?3:solved>=N-2?2:1,N+'개 중 '+solved+'개 낱말을 완성했어요. '+moves+'번 밀었어요.')}
+  setWord();
+  stage.onclick=function(e){
+    var d=e.target.closest('[data-dir]');if(d){move(d.dataset.dir);return}
+    if(e.target.closest('[data-jn]')&&!busy){resets++;sfx('shuffle');setWord()}
+  };
+  var sx=0,sy=0,sw=false;
+  stage.addEventListener('pointerdown',function(e){if(e.target.closest('#jnBoard')){sx=e.clientX;sy=e.clientY;sw=true}});
+  stage.addEventListener('pointerup',function(e){if(!sw)return;sw=false;var dx=e.clientX-sx,dy=e.clientY-sy;if(Math.max(Math.abs(dx),Math.abs(dy))<24)return;move(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'))});
+  var KEYS={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',w:'up',s:'down',a:'left',d:'right',W:'up',S:'down',A:'left',D:'right'};
+  keyHandler=function(e){if(KEYS[e.key]){move(KEYS[e.key]);return true}return false};
+  if(LOCAL)window.__nmGame={join:function(){return{board:board.map(function(t){return t&&t.s}),word:word,busy:busy,slide:function(d){var r=slide(board,d);return{moved:r.moved,b:r.b.map(function(t){return t&&t.s})}}}}};
+  cleanup=function(){timers.forEach(clearTimeout)};
+}
+
+/* 16. dictation: hear the word, type its spelling. words missed come back once at the end */
+function gDictation(stage,setStats){
+  var list=pick(snakeWords(),10),N=list.length,queue=list.map(function(w){return{w:w.w.toLowerCase(),m:w.m,missed:false}}),again=[];
+  var cur=null,first=0,hints=0,answered=0,showing=false,lock=false,timers=[],voice=!!window.speechSynthesis;
+  /* the word itself is the lesson here, so it is spoken even when sound effects are off */
+  function speak(text,rate){
+    if(!voice)return;
+    try{
+      speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate||.8;
+      var vs=speechSynthesis.getVoices(),v=vs.filter(function(x){return/^en[-_]US/i.test(x.lang)})[0]||vs.filter(function(x){return/^en/i.test(x.lang)})[0];
+      if(v)u.voice=v;speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  function upd(){setStats('한 번에 맞힘 '+first+' · 남은 낱말 '+(queue.length+again.length+(cur&&!showing?1:0)))}
+  stage.innerHTML='<div class="dc"><div class="bl-start dc-start"><p>영어 낱말을 읽어 줘요. 듣고 철자를 써 보세요. 소리를 켜 주세요.'+(voice?'':' (이 브라우저는 소리를 낼 수 없어서 뜻을 보고 써요.)')+'</p><button class="btn primary" id="dcGo">'+icon('play','fill')+'시작하기<span class="kbd hide-sm">Enter</span></button></div></div>';
+  function layout(){
+    stage.innerHTML='<div class="dc"><p class="dc-count" id="dcCount"></p>'+
+      '<div class="dc-ear"><button class="btn primary dc-play" id="dcPlay"'+(voice?'':' disabled')+'>'+icon('soundOn')+'듣기</button><button class="btn" id="dcSlow"'+(voice?'':' disabled')+'>천천히</button><button class="btn" id="dcMean">'+icon('bulb')+'뜻 보기</button></div>'+
+      '<p class="dc-mean" id="dcMeanText" hidden></p>'+
+      '<form class="dc-form" id="dcForm" autocomplete="off"><input class="tx dc-in" id="dcIn" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="20" aria-label="들은 낱말 쓰기"><button class="btn primary" type="submit">확인</button></form>'+
+      '<div class="dc-res" id="dcRes" aria-live="polite"></div></div>';
+    stage.querySelector('#dcPlay').onclick=function(){speak(cur.w);stage.querySelector('#dcIn').focus()};
+    stage.querySelector('#dcSlow').onclick=function(){speak(cur.w,.5);stage.querySelector('#dcIn').focus()};
+    stage.querySelector('#dcMean').onclick=function(){var m=stage.querySelector('#dcMeanText');if(m.hidden){m.hidden=false;hints++;sfx('hint')}stage.querySelector('#dcIn').focus()};
+    stage.querySelector('#dcForm').onsubmit=function(e){e.preventDefault();submit()};
+  }
+  function show(){
+    if(!queue.length){if(again.length){queue=again;again=[];toast('틀린 낱말을 한 번 더 써 봐요')}else{end();return}}
+    cur=queue.shift();showing=false;lock=false;
+    var m=stage.querySelector('#dcMeanText');m.textContent=cur.m;m.hidden=voice;
+    stage.querySelector('#dcCount').textContent=(answered+1)+'번째 낱말 · '+cur.w.length+'글자';
+    stage.querySelector('#dcRes').innerHTML='';
+    var inp=stage.querySelector('#dcIn');inp.value='';inp.disabled=false;inp.focus();
+    timers.push(setTimeout(function(){speak(cur.w)},300));upd();
+  }
+  function submit(){
+    if(lock)return;
+    if(showing){show();return}
+    var inp=stage.querySelector('#dcIn'),v=inp.value.trim().toLowerCase(),res=stage.querySelector('#dcRes');
+    if(!v){inp.classList.remove('shake');void inp.offsetWidth;inp.classList.add('shake');return}
+    answered++;
+    if(v===cur.w){
+      if(!cur.missed)first++;
+      lock=true;sfx('ok');res.innerHTML='<p class="right">'+icon('check')+'<b>'+esc(cur.w)+'</b> = '+esc(cur.m)+'</p>';
+      timers.push(setTimeout(show,1300));
+    }else{
+      if(!cur.missed){cur.missed=true;again.push(cur)}
+      sfx('bad');speak(cur.w,.7);showing=true;
+      /* the typed letters, with the wrong ones marked, above the right spelling */
+      var diff='';for(var i=0;i<Math.max(v.length,cur.w.length);i++){var ch=v[i];diff+=ch?'<span'+(ch!==cur.w[i]?' class="x"':'')+'>'+esc(ch)+'</span>':'<span class="miss">_</span>'}
+      res.innerHTML='<p class="diff" aria-label="내가 쓴 낱말 '+esc(v)+'">'+diff+'</p><p>정답 <b class="right">'+esc(cur.w)+'</b> = '+esc(cur.m)+'</p><p class="dc-next">Enter를 누르면 다음 낱말로 넘어가요</p>';
+      inp.disabled=false;inp.focus();
+    }
+    upd();
+  }
+  function end(){finish('dictation',first>=N*.9&&hints<=2?3:first>=N*.6?2:1,N+'개 중 '+first+'개를 한 번에 맞혔어요. 뜻 보기는 '+hints+'번 썼어요.')}
+  function begin(){sfx('start');layout();show()}
+  stage.querySelector('#dcGo').onclick=begin;stage.querySelector('#dcGo').focus({preventScroll:true});
+  keyHandler=function(e){if(!cur&&e.key==='Enter'){begin();return true}return false};
+  if(LOCAL)window.__nmGame={dictation:function(){return{word:cur&&cur.w,showing:showing,lock:lock}}};
+  cleanup=function(){timers.forEach(clearTimeout);if(voice)try{speechSynthesis.cancel()}catch(e){}};
 }
 
 /* teacher editor */
