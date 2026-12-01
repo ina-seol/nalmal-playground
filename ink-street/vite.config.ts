@@ -7,5 +7,5 @@ export default defineConfig({
   base: './',
   cacheDir: join(tmpdir(), 'ink-street-vite'),
   server: { port: 5181, fs: { allow: ['..'] } },
-  build: { assetsInlineLimit: 0, modulePreload: false },
+  build: { outDir: 'play', emptyOutDir: true, assetsInlineLimit: 0, modulePreload: false },
 });

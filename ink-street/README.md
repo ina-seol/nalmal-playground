@@ -1,5 +1,7 @@
 # 잉크 골목 산책 (Ink Street)
 
+**바로 하기:** https://ina-seol.github.io/nalmal-playground/ink-street/play/
+
 3·4학년 영어 대화 복습 게임. 펜으로 그린 골목을 아이가 아침부터 밤까지 걸으며 이웃 10명을 만납니다.
 낱말과 문장은 낱말 놀이터와 같은 `../words/3학년…txt`, `4학년…txt` 에서 읽습니다.
 
@@ -20,7 +22,7 @@ npm install --prefix ink-street
 npm run build --prefix ink-street
 ```
 
-`ink-street/dist/index.html` 한 파일과 `bgm.mp3` 가 나옵니다. 개발할 때는 `npm run dev --prefix ink-street` (포트 5181).
+`ink-street/play/index.html` 한 파일이 나오고, 커밋해서 올리면 위 주소에 바로 반영됩니다(GitHub Pages, main 브랜치). 배경음악은 저장소 맨 위 `bgm.mp3` 를 함께 씁니다. 개발할 때는 `npm run dev --prefix ink-street` (포트 5181).
 
 ## 파일
 

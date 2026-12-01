@@ -48,7 +48,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .bubble {
   position: absolute; transform: translate(-50%, -100%); max-width: 46cqw; padding: 1.1cqw 1.8cqw 1.2cqw;
   background: var(--paper); border: 2px solid var(--ink); border-radius: 22px; color: var(--ink);
-  box-shadow: 3px 4px 0 rgba(28, 28, 28, .12); text-align: center; animation: pop .32s cubic-bezier(.2, 1.4, .4, 1) both;
+  box-shadow: 3px 4px 0 rgba(28, 28, 28, .12); text-align: center; animation: pop .32s cubic-bezier(.25, 1, .5, 1) both;
 }
 .bubble::after { content: ""; position: absolute; left: var(--tail, 50%); bottom: -13px; width: 20px; height: 20px; background: var(--paper); border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: translateX(-50%) rotate(45deg) skew(8deg, 8deg); border-bottom-right-radius: 4px; }
 .bubble p { margin: 0; }
